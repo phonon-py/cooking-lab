@@ -1,0 +1,53 @@
+name: 調理記録
+description: 調理家電での調理結果（成功・失敗どちらも）を送る
+title: "[記録] "
+labels: ["record"]
+body:
+  - type: input
+    id: dish
+    attributes:
+      label: 料理名
+    validations:
+      required: true
+  - type: dropdown
+    id: appliance
+    attributes:
+      label: 家電カテゴリ
+      options:
+        - ホットクック
+        - ノンフライヤー（エアフライヤー）
+        - その他
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: 機種・型番
+      placeholder: 例）KN-HW24G
+  - type: input
+    id: settings
+    attributes:
+      label: モード・温度・時間
+      placeholder: 例）手動 > 煮物を作る（まぜない）20分＋保温4時間
+    validations:
+      required: true
+  - type: textarea
+    id: ingredients
+    attributes:
+      label: 材料と分量
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: 結果
+      options:
+        - success（うまくいった）
+        - partial（改善の余地あり）
+        - fail（向かない）
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: コツ・失敗の理由・次に試すこと
