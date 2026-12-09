@@ -7,14 +7,14 @@ temperature: 200
 time_min: 13
 keep_warm_min: null
 servings: TODO
-result: TODO
+result: success
 date: 2026-12-09
 author: phonon-py
 ---
 
 ## 材料
 
-- 鶏肉：TODO
+- 鶏肉：300g程度（もも・むねどちらでも同じ設定でOK）
 - しょうが：8g
 - 塩：小さじ1/3
 - しょうゆ：小さじ2
@@ -31,7 +31,7 @@ author: phonon-py
 
 ## 結果
 
-TODO
+成功。もも肉・むね肉どちらも同じ設定でうまく仕上がった。
 
 ## 次に試すこと
 
