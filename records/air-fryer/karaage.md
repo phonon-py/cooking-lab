@@ -6,7 +6,7 @@ mode: ノンフライ
 temperature: 200
 time_min: 13
 keep_warm_min: null
-servings: TODO
+servings: 2
 result: success
 date: 2026-12-09
 author: phonon-py

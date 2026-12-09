@@ -6,7 +6,7 @@ mode: TODO
 temperature: TODO
 time_min: TODO
 keep_warm_min: null
-servings: TODO
+servings: 2
 result: fail
 date: 2026-12-08
 author: phonon-py
