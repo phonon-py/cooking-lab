@@ -1,7 +1,7 @@
 ---
 title: 焼き餃子の温め直し
 appliance: air-fryer
-model: COSORI TurboBlaze（型番：TODO）
+model: COSORI TurboBlaze 6L
 mode: TODO
 temperature: TODO
 time_min: TODO
