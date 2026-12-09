@@ -16,6 +16,7 @@
 records/
   hotcook/      ホットクック
   air-fryer/    ノンフライヤー（エアフライヤー）
+  microwave/    電子レンジ（ソースなど）
 templates/
   record-template.md   記録のテンプレート
 ```
