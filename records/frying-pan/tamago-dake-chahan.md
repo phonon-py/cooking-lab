@@ -4,9 +4,9 @@ appliance: frying-pan
 model: TODO
 mode: 強火
 temperature: null
-time_min: TODO              # 実際の炒め時間は未計測（目安は強火で合計2〜3分）
+time_min: 2                 # 実際の炒め時間は約2分
 keep_warm_min: null
-servings: TODO              # ご飯230g分
+servings: 2                 # ご飯230g
 result: success
 date: 2026-12-15
 author: phonon-py
@@ -37,13 +37,15 @@ author: phonon-py
 
 成功。「うますぎる」「最高にうまい」。本人は、溜まった鶏油が効いたと考えている。
 
+実際の炒め時間は約2分。炒め終わりの目安は「卵が固まらない程度」だった。
+
 提案レシピからの変更点：
 
 - 卵液に入れる予定だった塩小さじ1/5を入れなかった。ほかは提案どおり
 
 ## 次に試すこと
 
-- 実際の炒め時間を計って記録する（TODO）
+- 
 
 ## 参考
 
