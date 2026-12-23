@@ -2,7 +2,7 @@
 title: イワシの焼き直し（ホッケと同時調理）
 appliance: air-fryer
 model: COSORI TurboBlaze 6L
-mode: TODO                  # 提案はノンフライ（実際の設定は確認中）
+mode: ノンフライ
 temperature: 200
 time_min: 6                 # 2分×3回
 keep_warm_min: null
@@ -23,7 +23,7 @@ author: phonon-py
 2. イワシを隣に入れ、約2分焼いて中心温度を確認する
 3. 2分の延長を2回行い、合計6分（2分×3回）で取り出す
 
-裏返し：TODO
+裏返し：なし
 
 オイルスプレー：なし
 

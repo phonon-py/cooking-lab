@@ -2,7 +2,7 @@
 title: シマホッケの生干し
 appliance: air-fryer
 model: COSORI TurboBlaze 6L
-mode: TODO                  # 提案はノンフライ（実際の設定は確認中）
+mode: ノンフライ
 temperature: 200
 time_min: 12
 keep_warm_min: null
@@ -23,7 +23,7 @@ author: phonon-py
 3. [イワシ](iwashi-reheat.md)を隣に入れ、さらに約2分焼いて確認する（ここまで約10分）
 4. 2分延長し、合計12分で取り出す
 
-裏返し：TODO（提案は裏返しなし）
+裏返し：なし
 
 オイルスプレー：なし
 
