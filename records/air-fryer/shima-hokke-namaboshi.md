@@ -3,7 +3,7 @@ title: シマホッケの生干し
 appliance: air-fryer
 model: COSORI TurboBlaze 6L
 mode: TODO                  # 提案はノンフライ（実際の設定は確認中）
-temperature: TODO           # 提案は200℃（実際の設定は確認中）
+temperature: 200
 time_min: 12
 keep_warm_min: null
 servings: TODO
@@ -18,8 +18,8 @@ author: phonon-py
 
 ## 手順
 
-1. 予熱する（実施したか TODO）
-2. ホッケだけで約8分焼く
+1. 200℃で予熱する（予熱時間 TODO）
+2. ホッケだけで200℃で約8分焼く
 3. [イワシ](iwashi-reheat.md)を隣に入れ、さらに約2分焼いて確認する（ここまで約10分）
 4. 2分延長し、合計12分で取り出す
 
